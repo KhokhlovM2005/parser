@@ -1,0 +1,207 @@
+[
+    {
+        "time": "2025-12-26T16:05:30.000Z",
+        "title": "Apple II, C64, ZX Spectrum, BBC Micro, Amstrad CPC и другие. Почему в войне за пользователя победили не самые лучшие",
+        "link": "https://habr.com/ru/companies/timeweb/articles/976818/"
+    },
+    {
+        "time": "2025-12-26T15:06:03.000Z",
+        "title": "Как превратить звонки техподдержки в самообновляемую базу знаний на Python и LLM",
+        "link": "https://habr.com/ru/companies/exolve/articles/980740/"
+    },
+    {
+        "time": "2025-12-26T14:31:39.000Z",
+        "title": "«Киловатты красоты: Как в Колумбии электроучет подружили с искусством»",
+        "link": "https://habr.com/ru/articles/980966/"
+    },
+    {
+        "time": "2025-12-26T14:10:03.000Z",
+        "title": "Blackview Xplore 2 Projector — броневик с аккумулятором 20Ач и… проектором",
+        "link": "https://habr.com/ru/articles/977502/"
+    },
+    {
+        "time": "2025-12-26T13:50:16.000Z",
+        "title": "Борьба с лавиной информации",
+        "link": "https://habr.com/ru/articles/980950/"
+    },
+    {
+        "time": "2025-12-26T13:47:35.000Z",
+        "title": "Как выжать максимум метрик из GitLab CI/CD",
+        "link": "https://habr.com/ru/companies/docdoc/articles/980860/"
+    },
+    {
+        "time": "2025-12-26T13:46:12.000Z",
+        "title": "Как я в 15 лет собрал LLVM ToolChain на Windows без MSVC",
+        "link": "https://habr.com/ru/articles/980942/"
+    },
+    {
+        "time": "2025-12-26T13:38:54.000Z",
+        "title": "Автоматизированный установщик ПО на Linux сервере",
+        "link": "https://habr.com/ru/articles/980874/"
+    },
+    {
+        "time": "2025-12-26T12:32:00.000Z",
+        "title": "Написал свой ngrok за 10 часов (Antigravity + Claude Code)",
+        "link": "https://habr.com/ru/articles/980896/"
+    },
+    {
+        "time": "2025-12-26T12:16:59.000Z",
+        "title": "Библиотека KASWeb — Kandelaber's Async & Safe Web requests",
+        "link": "https://habr.com/ru/articles/980888/"
+    },
+    {
+        "time": "2025-12-26T12:13:49.000Z",
+        "title": "Agile-коучи больше не нужны? Что на самом деле происходит с профессией и куда она придёт к 2029 году",
+        "link": "https://habr.com/ru/companies/raiffeisenbank/articles/980884/"
+    },
+    {
+        "time": "2025-12-26T12:07:08.000Z",
+        "title": "От голосовых к тексту: делаем Telegram-бота для расшифровки аудио на модели от СБЕР — GigaAM-v3",
+        "link": "https://habr.com/ru/articles/979038/"
+    },
+    {
+        "time": "2025-12-26T11:56:35.000Z",
+        "title": "ИИ, что же ты с нами сделал?! Собрали финальную картину 2025-го о привычках, эффективности и рисках",
+        "link": "https://habr.com/ru/companies/ncloudtech/articles/980238/"
+    },
+    {
+        "time": "2025-12-26T11:45:56.000Z",
+        "title": "Классифицируем пневмонию по рентгену на Python: Практический гайд с Keras",
+        "link": "https://habr.com/ru/articles/980866/"
+    },
+    {
+        "time": "2025-12-26T11:05:51.000Z",
+        "title": "Из Москвы к Персидскому заливу на мотоцикле. 5 часть",
+        "link": "https://habr.com/ru/companies/sportmaster_lab/articles/980774/"
+    },
+    {
+        "time": "2025-12-26T11:00:49.000Z",
+        "title": "В фокусе RVD: трендовые уязвимости декабря",
+        "link": "https://habr.com/ru/companies/rvision/articles/980724/"
+    },
+    {
+        "time": "2025-12-26T10:56:30.000Z",
+        "title": "Стать CTO непросто, но я попробую",
+        "link": "https://habr.com/ru/companies/kts/articles/980844/"
+    },
+    {
+        "time": "2025-12-26T10:42:28.000Z",
+        "title": "Это решение суда поразило всех: иск на 766 000 000 рублей за надпись «Я люблю свою семью»",
+        "link": "https://habr.com/ru/articles/980836/"
+    },
+    {
+        "time": "2025-12-26T10:20:09.000Z",
+        "title": "Я участвовал в Advent of Code каждый год, начиная с 2021, и мне есть что сказать",
+        "link": "https://habr.com/ru/companies/skbkontur/articles/980476/"
+    },
+    {
+        "time": "2025-12-26T10:17:33.000Z",
+        "title": "Как гирокомпас рассорил инженеров и привёл Эйнштейна в патентный суд",
+        "link": "https://habr.com/ru/companies/first/articles/980822/"
+    },
+    {
+        "time": "2025-12-26T10:16:41.000Z",
+        "title": "Когда один Excel-файл убивает 100-миллионный бизнес",
+        "link": "https://habr.com/ru/articles/980818/"
+    },
+    {
+        "time": "2025-12-26T10:15:39.000Z",
+        "title": "Новый open source Java коннектор для Tarantool: практика с примерами кода",
+        "link": "https://habr.com/ru/companies/vktech/articles/980380/"
+    },
+    {
+        "time": "2025-12-26T10:03:15.000Z",
+        "title": "MBZUAI – первый в мире университет по искусственному интеллекту",
+        "link": "https://habr.com/ru/articles/980502/"
+    },
+    {
+        "time": "2025-12-26T10:02:24.000Z",
+        "title": "Я делал фасад на стройке и понял, почему заказчик переплатил 14 млн",
+        "link": "https://habr.com/ru/companies/tn/articles/980806/"
+    },
+    {
+        "time": "2025-12-26T09:58:27.000Z",
+        "title": "Как построить идеальную «песочницу» для ML-моделей",
+        "link": "https://habr.com/ru/companies/k2tech/articles/980802/"
+    },
+    {
+        "time": "2025-12-26T09:46:36.000Z",
+        "title": "Как я перестал лениться и написал бота, который переносит слова из Kindle в ReWord за меня (теперь с ИИ)",
+        "link": "https://habr.com/ru/articles/980792/"
+    },
+    {
+        "time": "2025-12-26T09:12:57.000Z",
+        "title": "Оптимизация Power BI: как одно свойство уменьшает размер модели на 30%",
+        "link": "https://habr.com/ru/companies/lemana_tech/articles/980564/"
+    },
+    {
+        "time": "2025-12-26T09:01:30.000Z",
+        "title": "Необычные ёлочные ретрогирлянды из СССР",
+        "link": "https://habr.com/ru/companies/ruvds/articles/978768/"
+    },
+    {
+        "time": "2025-12-26T09:00:29.000Z",
+        "title": "Анализируем вредоносное ПО на примере семпла от группировки BO Team: подробный мануал для начинающих",
+        "link": "https://habr.com/ru/companies/ru_mts/articles/980374/"
+    },
+    {
+        "time": "2025-12-26T08:59:15.000Z",
+        "title": "Взрыв мозга: почему Google, OpenAI и Anthropic не понимают математику",
+        "link": "https://habr.com/ru/companies/bothub/articles/980760/"
+    },
+    {
+        "time": "2025-12-26T08:45:27.000Z",
+        "title": "Go после Rust: краб и суслик",
+        "link": "https://habr.com/ru/articles/980752/"
+    },
+    {
+        "time": "2025-12-26T08:42:23.000Z",
+        "title": "Будущее web-разработки для веб-студий и digital-агентств: проектная разработка клиентских сайтов в эпоху ИИ",
+        "link": "https://habr.com/ru/articles/980726/"
+    },
+    {
+        "time": "2025-12-26T08:23:05.000Z",
+        "title": "Самодельный датчик движения на Zigbee для Home Assistant и Zigbee2MQTT",
+        "link": "https://habr.com/ru/articles/980738/"
+    },
+    {
+        "time": "2025-12-26T08:16:24.000Z",
+        "title": "Для чего нужен Умный дом и почему я разработала свое устройство",
+        "link": "https://habr.com/ru/articles/980734/"
+    },
+    {
+        "time": "2025-12-26T08:06:20.000Z",
+        "title": "«Персональные Системы Связи». Wi-Fi по-нижегородски",
+        "link": "https://habr.com/ru/companies/timeweb/articles/962846/"
+    },
+    {
+        "time": "2025-12-26T08:01:19.000Z",
+        "title": "7 книг для чтения на каникулах",
+        "link": "https://habr.com/ru/companies/onlinepatent/articles/980530/"
+    },
+    {
+        "time": "2025-12-26T08:00:18.000Z",
+        "title": "Навыки агентов (Agent Skills): что это такое и почему это больше, чем «папка с промптами»",
+        "link": "https://habr.com/ru/companies/bitrix/articles/980654/"
+    },
+    {
+        "time": "2025-12-26T08:00:16.000Z",
+        "title": "Три промпта — три результата: как качество запроса определяет качество автотестов",
+        "link": "https://habr.com/ru/companies/rostelecom/articles/980584/"
+    },
+    {
+        "time": "2025-12-26T07:34:11.000Z",
+        "title": "Настройка .NET Aspire с AWS и LocalStack",
+        "link": "https://habr.com/ru/companies/otus/articles/980586/"
+    },
+    {
+        "time": "2025-12-26T07:24:21.000Z",
+        "title": "Какие тренды задают лучшие IT-компании России по созданию сайтов 2026 года",
+        "link": "https://habr.com/ru/articles/980712/"
+    },
+    {
+        "time": "2025-12-26T07:15:59.000Z",
+        "title": "Мобильное приложение для SaaS-платформы: не роскошь, а инструмент роста бизнеса",
+        "link": "https://habr.com/ru/companies/teamly/articles/980116/"
+    }
+]
